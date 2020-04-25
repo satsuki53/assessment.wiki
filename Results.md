@@ -1,1 +1,17 @@
 # 診断結果
+- {userName}のいいところは１です。{userName}の１は素敵です。
+- {userName}のいいところは２です。{userName}の２は素敵です。
+- {userName}のいいところは３です。{userName}の３は素敵です。
+- {userName}のいいところは４です。{userName}の４は素敵です。
+- {userName}のいいところは５です。{userName}の５は素敵です。
+- {userName}のいいところは６です。{userName}の６は素敵です。
+- {userName}のいいところは７です。{userName}の７は素敵です。
+- {userName}のいいところは８です。{userName}の８は素敵です。
+- {userName}のいいところは９です。{userName}の９は素敵です。
+- {userName}のいいところは１０です。{userName}の１０は素敵です。
+- {userName}のいいところは１１です。{userName}の１１は素敵です。
+- {userName}のいいところは１２です。{userName}の１２は素敵です。
+- {userName}のいいところは１３です。{userName}の１３は素敵です。
+- {userName}のいいところは１４です。{userName}の１４は素敵です。
+- {userName}のいいところは１５です。{userName}の１５は素敵です。最高。
+- {userName}のいいところは優しさです。
